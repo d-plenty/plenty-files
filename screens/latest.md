@@ -1,49 +1,53 @@
 # screens: failure
 
-- commit: 1e1dc4e5355724d50f609a2ad57ddff7841388e2
+- commit: 7465189f8cbb891dcd44601212da207b60fbf0e8
 - ref: main
-- run: https://github.com/d-plenty/plenty-files/actions/runs/47100993571
-- time: 2026-12-03T12:03:23Z
+- run: https://github.com/d-plenty/plenty-files/actions/runs/47102026356
+- time: 2026-12-03T12:07:04Z
 
 ## Errors
 ```
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/ReadTextActivity.kt:161:31 Candidate 'fun View.beVisible(): Unit' is inapplicable because of a receiver type mismatch.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/ReadTextActivity.kt:357:31 Candidate 'fun RemoteViews.setBackgroundColor(id: Int, color: Int): Unit' is inapplicable because of a receiver type mismatch.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/ReadTextActivity.kt:405:31 Candidate 'fun View.beGone(): Unit' is inapplicable because of a receiver type mismatch.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:19:18 Unresolved reference 'ic_launcher_red'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:20:18 Unresolved reference 'ic_launcher_pink'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:21:18 Unresolved reference 'ic_launcher_purple'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:22:18 Unresolved reference 'ic_launcher_deep_purple'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:23:18 Unresolved reference 'ic_launcher_indigo'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:24:18 Unresolved reference 'ic_launcher_blue'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:25:18 Unresolved reference 'ic_launcher_light_blue'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:26:18 Unresolved reference 'ic_launcher_cyan'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:27:18 Unresolved reference 'ic_launcher_teal'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:29:18 Unresolved reference 'ic_launcher_light_green'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:30:18 Unresolved reference 'ic_launcher_lime'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:31:18 Unresolved reference 'ic_launcher_yellow'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:32:18 Unresolved reference 'ic_launcher_amber'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:33:18 Unresolved reference 'ic_launcher_orange'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:34:18 Unresolved reference 'ic_launcher_deep_orange'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:35:18 Unresolved reference 'ic_launcher_brown'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:36:18 Unresolved reference 'ic_launcher_blue_grey'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:37:18 Unresolved reference 'ic_launcher_grey_black'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/dialogs/ChangeViewTypeDialog.kt:28:41 Candidate 'fun View.beGone(): Unit' is inapplicable because of a receiver type mismatch.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796299109330.json
+e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/MimeTypesActivity.kt:66:34 Unresolved reference 'f_cat_apps'.
+e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/storage/Places.kt:59:90 Unresolved reference 'f_this_phone'.
+e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/storage/Places.kt:72:117 Unresolved reference 'f_usb_drive'.
+e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/storage/Places.kt:72:163 Unresolved reference 'f_sd_card'.
+e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/storage/Places.kt:81:89 Unresolved reference 'f_this_phone'.
 
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/build/reports/problems/problems-report.html
+> Task :app:compileFossDebugKotlin FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796299491041.json
 
+--
 FAILURE: Build failed with an exception.
 
 * What went wrong:
 Execution failed for task ':app:compileFossDebugKotlin' (registered by plugin 'com.android.internal.application').
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: UNRESOLVED_REFERENCE_WRONG_RECEIVER
+   > Kotlin compiler: UNRESOLVED_REFERENCE
        Kotlin compiler error
-         Candidate 'fun View.beVisible(): Unit' is inapplicable because of a receiver type mismatch.
+         Unresolved reference 'f_cat_apps'.
+         Location: /home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/MimeTypesActivity.kt:66
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/String.kt:123:37 'enum entry WEBP: Bitmap.CompressFormat' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/String.kt:336:55 Redundant call of conversion method.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/TabLayout.kt:8:5 'fun setOnTabSelectedListener(p0: TabLayout.OnTabSelectedListener?): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:55:29 'static field FLAG_IGNORE_GLOBAL_SETTING: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:68:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/extensions/View.kt:70:19 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:665:48 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:65 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:407:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:32 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:32 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:413:69 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:413:72 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:417:60 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:418:59 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:418:62 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
@@ -111,32 +115,16 @@ w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/ma
 > Task :plenty-apps:commons:compressDebugJavaRes
 > Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
-> Task :app:mergeLibDexFossDebug
+
+> Task :app:compileFossDebugKotlin
+e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/MimeTypesActivity.kt:66:34 Unresolved reference 'f_cat_apps'.
+e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/storage/Places.kt:59:90 Unresolved reference 'f_this_phone'.
+e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/storage/Places.kt:72:117 Unresolved reference 'f_usb_drive'.
+e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/storage/Places.kt:72:163 Unresolved reference 'f_sd_card'.
+e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/storage/Places.kt:81:89 Unresolved reference 'f_this_phone'.
 
 > Task :app:compileFossDebugKotlin FAILED
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/ReadTextActivity.kt:161:31 Candidate 'fun View.beVisible(): Unit' is inapplicable because of a receiver type mismatch.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/ReadTextActivity.kt:357:31 Candidate 'fun RemoteViews.setBackgroundColor(id: Int, color: Int): Unit' is inapplicable because of a receiver type mismatch.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/ReadTextActivity.kt:405:31 Candidate 'fun View.beGone(): Unit' is inapplicable because of a receiver type mismatch.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:19:18 Unresolved reference 'ic_launcher_red'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:20:18 Unresolved reference 'ic_launcher_pink'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:21:18 Unresolved reference 'ic_launcher_purple'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:22:18 Unresolved reference 'ic_launcher_deep_purple'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:23:18 Unresolved reference 'ic_launcher_indigo'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:24:18 Unresolved reference 'ic_launcher_blue'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:25:18 Unresolved reference 'ic_launcher_light_blue'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:26:18 Unresolved reference 'ic_launcher_cyan'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:27:18 Unresolved reference 'ic_launcher_teal'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:29:18 Unresolved reference 'ic_launcher_light_green'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:30:18 Unresolved reference 'ic_launcher_lime'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:31:18 Unresolved reference 'ic_launcher_yellow'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:32:18 Unresolved reference 'ic_launcher_amber'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:33:18 Unresolved reference 'ic_launcher_orange'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:34:18 Unresolved reference 'ic_launcher_deep_orange'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:35:18 Unresolved reference 'ic_launcher_brown'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:36:18 Unresolved reference 'ic_launcher_blue_grey'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/SimpleActivity.kt:37:18 Unresolved reference 'ic_launcher_grey_black'.
-e: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/dialogs/ChangeViewTypeDialog.kt:28:41 Candidate 'fun View.beGone(): Unit' is inapplicable because of a receiver type mismatch.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796299109330.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796299491041.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/build/reports/problems/problems-report.html
 
@@ -145,10 +133,10 @@ FAILURE: Build failed with an exception.
 * What went wrong:
 Execution failed for task ':app:compileFossDebugKotlin' (registered by plugin 'com.android.internal.application').
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: UNRESOLVED_REFERENCE_WRONG_RECEIVER
+   > Kotlin compiler: UNRESOLVED_REFERENCE
        Kotlin compiler error
-         Candidate 'fun View.beVisible(): Unit' is inapplicable because of a receiver type mismatch.
-         Location: /home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/ReadTextActivity.kt:161
+         Unresolved reference 'f_cat_apps'.
+         Location: /home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/family/plenty/files/activities/MimeTypesActivity.kt:66
 
 * Try:
 > Run with --stacktrace option to get the stack trace.
@@ -162,6 +150,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 5m 3s
-55 actionable tasks: 55 executed
+BUILD FAILED in 2m 15s
+54 actionable tasks: 54 executed
 ```

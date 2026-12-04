@@ -1,9 +1,9 @@
 # screens: success
 
-- commit: f41171cb9dde85fa92581f1efae3357aad7e75df
+- commit: ce6da28660fd26d5380a961bd2ec3e2fa7bceacf
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47230733603
-- time: 2026-12-04T00:11:28Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47236384053
+- time: 2026-12-04T01:07:01Z
 
 ## Errors
 ```
@@ -55,7 +55,7 @@ w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796341957509.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796345456661.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/build/reports/problems/problems-report.html
 
@@ -65,7 +65,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4m
+BUILD SUCCESSFUL in 2m 9s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -92,8 +92,8 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Your data: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
 - Settings > About Recycle bin: opened a new screen or dialog
-- Settings > Privacy and security: opened another app (com.google.android.apps.nexuslauncher)
-- Settings > Safe folder: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen or dialog
+- Settings > Safe folder: opened another app (com.google.android.apps.nexuslauncher)
 - Settings > Advanced: opened a new screen or dialog
 - Settings > Help: opened another app (com.android.chrome)
 - Settings > About: opened a new screen or dialog

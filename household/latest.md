@@ -1,15 +1,18 @@
 # household: success
 
-- commit: f41171cb9dde85fa92581f1efae3357aad7e75df
+- commit: ce6da28660fd26d5380a961bd2ec3e2fa7bceacf
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47230734121
-- time: 2026-12-04T00:20:40Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47236384586
+- time: 2026-12-04T01:01:20Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:50 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Converters.kt:41:34 Condition is always 'false'.
+w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:21:97 Unchecked cast of 'MutableList<Contact?>' to 'ArrayList<Contact>'.
 w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:150:67 Unchecked cast of 'MutableList<Long?>' to 'ArrayList<Long>'.
 w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:25:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
@@ -65,7 +68,6 @@ w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/
 > Task :plenty-apps:commons:compressDebugJavaRes
 > Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
-> Task :app:mergeLibDexFossDebug
 
 > Task :app:compileFossDebugKotlin
 w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:33:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
@@ -75,10 +77,11 @@ w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/
 > Task :app:mergeFossDebugJavaResource
 > Task :app:dexBuilderFossDebug
 > Task :app:mergeProjectDexFossDebug
+> Task :app:mergeLibDexFossDebug
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796342861164.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796344926602.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -88,7 +91,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 47s
+BUILD SUCCESSFUL in 1m 27s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -101,9 +104,6 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - light: main screen: opened Downloads, 0 B
 - light: main screen: opened Images, 0 B
 - light: tab Safe folder: opened Downloads, 0 B
-- light: tab Clean, tab 1 of 4: opened Downloads, 0 B
-- light: tab Browse, tab 2 of 4: opened Downloads, 0 B
-- light: tab Share, tab 4 of 4: opened QR code, Scan the code on their Receive screen
 - Settings > Accounts and clouds: opened a new screen or dialog
 - Settings > Browsing: opened a new screen or dialog
 - Settings > Clean-up: opened a new screen or dialog
@@ -127,7 +127,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Google sdk_gphone64_x86_64", "dev_8ZDFHio6.", "on", null]], "records": {}}
-- uninstalled and installed again: {"devices": [["Google sdk_gphone64_x86_64", "dev_8ZDFHio6.", "removed", "dev_r8JUO0xhaJYY"], ["Google sdk_gphone64_x86_64", "dev_r8JUO0xh.", "on", null]], "records": {}}
+- first install, after the Plenty Connect app: {"devices": [["Google sdk_gphone64_x86_64", "dev__2G8242W.", "on", null]], "records": {}}
+- uninstalled and installed again: {"devices": [["Google sdk_gphone64_x86_64", "dev__2G8242W.", "removed", "dev_rwRHYPh_AE3i"], ["Google sdk_gphone64_x86_64", "dev_rwRHYPh_.", "on", null]], "records": {}}
 1 problems
 ```

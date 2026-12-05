@@ -240,8 +240,8 @@ dark: tab Bin
 ![dark: tab Add](shots/057-dark-tab-add.png)  
 dark: tab Add
 
-![dark: tab This phone, 5.2 GB free](shots/058-dark-tab-this-phone-5-2-gb-free.png)  
-dark: tab This phone, 5.2 GB free
+![dark: tab This phone, 5 GB free](shots/058-dark-tab-this-phone-5-gb-free.png)  
+dark: tab This phone, 5 GB free
 
 ![dark: tab Clean, tab 1 of 4](shots/059-dark-tab-clean-tab-1-of-4.png)  
 dark: tab Clean, tab 1 of 4

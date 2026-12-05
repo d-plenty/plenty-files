@@ -1,15 +1,17 @@
 # household-release: success
 
-- commit: 638c42d68e9bd636747e3e49d63ec6110aad8e75
+- commit: b267ad51d045fa4b9879187ab5b2b93cc2301612
 - ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47495643969
-- time: 2026-12-05T08:40:19Z
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47533523843
+- time: 2026-12-05T16:03:09Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:28 'static field PROTOCOL_ICQ: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:28 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:28 'static field PROTOCOL_GOOGLE_TALK: Int' is deprecated. Deprecated in Java.
@@ -51,8 +53,8 @@ w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
 > Task :plenty-apps:commons:compressReleaseJavaRes
-> Task :plenty-apps:commons:bundleLibCompileToJarRelease
 > Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
+> Task :plenty-apps:commons:bundleLibCompileToJarRelease
 
 > Task :app:compileFossReleaseKotlin
 w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
@@ -69,7 +71,7 @@ w: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796458893769.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796485589303.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -79,7 +81,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4m 2s
+BUILD SUCCESSFUL in 3m 5s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-files/plenty-files/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -99,10 +101,8 @@ Screen: normal, 1080x2400
 ## light
 
 - light: main screen: opened Downloads, 0 B
-- light: main screen: opened Images, 0 B
 - light: tab Clean, tab 1 of 4: opened App caches, Apps rebuild these when needed. Android asks you to confirm.
 - light: tab Browse, tab 2 of 4: opened Downloads, 0 B
-- light: tab Share, tab 4 of 4: opened QR code, Scan the code on their Receive screen
 - Settings > Accounts and clouds: opened a new screen or dialog
 - Settings > Browsing: opened a new screen or dialog
 - Settings > Clean-up: opened a new screen or dialog
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_j0Qrw_BP.", "removed", null], ["Work phone", "dev_ehZQDeuz.", "on", null], ["Google sdk_gphone64_x86_64", "dev_ADjXrUIC.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_j0Qrw_BP.", "removed", null], ["Work phone", "dev_ehZQDeuz.", "on", null], ["Google sdk_gphone64_x86_64", "dev_ADjXrUIC.", "removed", "dev_FqPcPSDcf13a"], ["Google sdk_gphone64_x86_64", "dev_FqPcPSDc.", "on", null]], "records": {"settings": {"(other)": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_j0Qrw_BP.", "removed", null], ["Work phone", "dev_ehZQDeuz.", "on", null], ["Google sdk_gphone64_x86_64", "dev_ADjXrUIC.", "removed", "dev_FqPcPSDcf13a"], ["Google sdk_gphone64_x86_64", "dev_FqPcPSDc.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_X-iiEgk2.", "removed", null], ["Work phone", "dev_7wQJ9mJS.", "on", null], ["Google sdk_gphone64_x86_64", "dev_-ExsueSW.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_X-iiEgk2.", "removed", null], ["Work phone", "dev_7wQJ9mJS.", "on", null], ["Google sdk_gphone64_x86_64", "dev_-ExsueSW.", "removed", "dev_vLzLvPSF3Fj_"], ["Google sdk_gphone64_x86_64", "dev_vLzLvPSF.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_X-iiEgk2.", "removed", null], ["Work phone", "dev_7wQJ9mJS.", "on", null], ["Google sdk_gphone64_x86_64", "dev_-ExsueSW.", "removed", "dev_vLzLvPSF3Fj_"], ["Google sdk_gphone64_x86_64", "dev_vLzLvPSF.", "on", null]], "records": {"settings": {"(other)": 1}}}
 1 problems
 ```

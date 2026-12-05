@@ -9,158 +9,257 @@ None found.
 ![light: Invoice.pdf](shots/001-light-invoice-pdf.png)  
 light: Invoice.pdf
 
-![light: Letter.docx](shots/002-light-letter-docx.png)  
+![light: Invoice.pdf > Tools](shots/002-light-invoice-pdf-tools.png)  
+light: Invoice.pdf > Tools
+
+![light: Invoice.pdf > Select text](shots/003-light-invoice-pdf-select-text.png)  
+light: Invoice.pdf > Select text
+
+![light: Invoice.pdf > More](shots/004-light-invoice-pdf-more.png)  
+light: Invoice.pdf > More
+
+![light: Invoice.pdf > Draw](shots/005-light-invoice-pdf-draw.png)  
+light: Invoice.pdf > Draw
+
+![light: Letter.docx](shots/006-light-letter-docx.png)  
 light: Letter.docx
 
-![light: Budget.xlsx](shots/003-light-budget-xlsx.png)  
+![light: Budget.xlsx](shots/007-light-budget-xlsx.png)  
 light: Budget.xlsx
 
-![light: Talk.pptx](shots/004-light-talk-pptx.png)  
+![light: Budget.xlsx > Find](shots/008-light-budget-xlsx-find.png)  
+light: Budget.xlsx > Find
+
+![light: Talk.pptx](shots/009-light-talk-pptx.png)  
 light: Talk.pptx
 
-![light: Notes.odt](shots/005-light-notes-odt.png)  
+![light: Notes.odt](shots/010-light-notes-odt.png)  
 light: Notes.odt
 
-![light: Short story.epub](shots/006-light-short-story-epub.png)  
+![light: Short story.epub](shots/011-light-short-story-epub.png)  
 light: Short story.epub
 
-![light: Readme.md](shots/007-light-readme-md.png)  
+![light: Short story.epub > Contents](shots/012-light-short-story-epub-contents.png)  
+light: Short story.epub > Contents
+
+![light: Short story.epub > Next chapter](shots/013-light-short-story-epub-next-chapter.png)  
+light: Short story.epub > Next chapter
+
+![light: Readme.md](shots/014-light-readme-md.png)  
 light: Readme.md
 
-![light: Contacts.csv](shots/008-light-contacts-csv.png)  
+![light: Contacts.csv](shots/015-light-contacts-csv.png)  
 light: Contacts.csv
 
-![light: Photo.png](shots/009-light-photo-png.png)  
+![light: Photo.png](shots/016-light-photo-png.png)  
 light: Photo.png
 
-![light: Voice note.wav](shots/010-light-voice-note-wav.png)  
+![light: Voice note.wav](shots/017-light-voice-note-wav.png)  
 light: Voice note.wav
 
-![light: Clip.mp4](shots/011-light-clip-mp4.png)  
+![light: Clip.mp4](shots/018-light-clip-mp4.png)  
 light: Clip.mp4
 
-![light: Backup.tar.gz](shots/012-light-backup-tar-gz.png)  
+![light: Backup.tar.gz](shots/019-light-backup-tar-gz.png)  
 light: Backup.tar.gz
 
-![light: Photos.7z](shots/013-light-photos-7z.png)  
+![light: Photos.7z](shots/020-light-photos-7z.png)  
 light: Photos.7z
 
-![light: scanner](shots/014-light-scanner.png)  
+![light: scanner](shots/021-light-scanner.png)  
 light: scanner
 
-![light: Save scan](shots/015-light-save-scan.png)  
+![light: scanner, Auto capture on](shots/022-light-scanner-auto-capture-on.png)  
+light: scanner, Auto capture on
+
+![light: Save scan](shots/023-light-save-scan.png)  
 light: Save scan
 
-![light: Save scan, lower down](shots/016-light-save-scan-lower-down.png)  
+![light: Save scan, lower down](shots/024-light-save-scan-lower-down.png)  
 light: Save scan, lower down
 
-![light: Make Plenty Files your default](shots/017-light-make-plenty-files-your-default.png)  
+![light: Save scan > Crop](shots/025-light-save-scan-crop.png)  
+light: Save scan > Crop
+
+![light: Save scan > Select text](shots/026-light-save-scan-select-text.png)  
+light: Save scan > Select text
+
+Saved scans: `Scan 5 Dec 2026 14.45.pdf
+Scans`
+
+![light: Make Plenty Files your default](shots/027-light-make-plenty-files-your-default.png)  
 light: Make Plenty Files your default
 
 
 ## dark
 
-![dark: Invoice.pdf](shots/018-dark-invoice-pdf.png)  
+![dark: Invoice.pdf](shots/028-dark-invoice-pdf.png)  
 dark: Invoice.pdf
 
-![dark: Letter.docx](shots/019-dark-letter-docx.png)  
+![dark: Invoice.pdf > Tools](shots/029-dark-invoice-pdf-tools.png)  
+dark: Invoice.pdf > Tools
+
+![dark: Invoice.pdf > Select text](shots/030-dark-invoice-pdf-select-text.png)  
+dark: Invoice.pdf > Select text
+
+![dark: Invoice.pdf > More](shots/031-dark-invoice-pdf-more.png)  
+dark: Invoice.pdf > More
+
+![dark: Invoice.pdf > Draw](shots/032-dark-invoice-pdf-draw.png)  
+dark: Invoice.pdf > Draw
+
+![dark: Letter.docx](shots/033-dark-letter-docx.png)  
 dark: Letter.docx
 
-![dark: Budget.xlsx](shots/020-dark-budget-xlsx.png)  
+![dark: Letter.docx > Find](shots/034-dark-letter-docx-find.png)  
+dark: Letter.docx > Find
+
+![dark: Budget.xlsx](shots/035-dark-budget-xlsx.png)  
 dark: Budget.xlsx
 
-![dark: Talk.pptx](shots/021-dark-talk-pptx.png)  
+![dark: Budget.xlsx > Find](shots/036-dark-budget-xlsx-find.png)  
+dark: Budget.xlsx > Find
+
+![dark: Talk.pptx](shots/037-dark-talk-pptx.png)  
 dark: Talk.pptx
 
-![dark: Notes.odt](shots/022-dark-notes-odt.png)  
+![dark: Notes.odt](shots/038-dark-notes-odt.png)  
 dark: Notes.odt
 
-![dark: Short story.epub](shots/023-dark-short-story-epub.png)  
+![dark: Short story.epub](shots/039-dark-short-story-epub.png)  
 dark: Short story.epub
 
-![dark: Readme.md](shots/024-dark-readme-md.png)  
+![dark: Short story.epub > Contents](shots/040-dark-short-story-epub-contents.png)  
+dark: Short story.epub > Contents
+
+![dark: Short story.epub > Next chapter](shots/041-dark-short-story-epub-next-chapter.png)  
+dark: Short story.epub > Next chapter
+
+![dark: Readme.md](shots/042-dark-readme-md.png)  
 dark: Readme.md
 
-![dark: Contacts.csv](shots/025-dark-contacts-csv.png)  
+![dark: Contacts.csv](shots/043-dark-contacts-csv.png)  
 dark: Contacts.csv
 
-![dark: Photo.png](shots/026-dark-photo-png.png)  
+![dark: Photo.png](shots/044-dark-photo-png.png)  
 dark: Photo.png
 
-![dark: Voice note.wav](shots/027-dark-voice-note-wav.png)  
+![dark: Voice note.wav](shots/045-dark-voice-note-wav.png)  
 dark: Voice note.wav
 
-![dark: Clip.mp4](shots/028-dark-clip-mp4.png)  
+![dark: Clip.mp4](shots/046-dark-clip-mp4.png)  
 dark: Clip.mp4
 
-![dark: Backup.tar.gz](shots/029-dark-backup-tar-gz.png)  
+![dark: Backup.tar.gz](shots/047-dark-backup-tar-gz.png)  
 dark: Backup.tar.gz
 
-![dark: Photos.7z](shots/030-dark-photos-7z.png)  
+![dark: Photos.7z](shots/048-dark-photos-7z.png)  
 dark: Photos.7z
 
-![dark: scanner](shots/031-dark-scanner.png)  
+![dark: scanner](shots/049-dark-scanner.png)  
 dark: scanner
 
-![dark: Save scan](shots/032-dark-save-scan.png)  
+![dark: scanner, Auto capture on](shots/050-dark-scanner-auto-capture-on.png)  
+dark: scanner, Auto capture on
+
+![dark: Save scan](shots/051-dark-save-scan.png)  
 dark: Save scan
 
-![dark: Save scan, lower down](shots/033-dark-save-scan-lower-down.png)  
+![dark: Save scan, lower down](shots/052-dark-save-scan-lower-down.png)  
 dark: Save scan, lower down
 
-![dark: Make Plenty Files your default](shots/034-dark-make-plenty-files-your-default.png)  
+![dark: Save scan > Crop](shots/053-dark-save-scan-crop.png)  
+dark: Save scan > Crop
+
+![dark: Save scan > Select text](shots/054-dark-save-scan-select-text.png)  
+dark: Save scan > Select text
+
+![dark: Make Plenty Files your default](shots/055-dark-make-plenty-files-your-default.png)  
 dark: Make Plenty Files your default
 
 
 ## big text
 
-![big text: Invoice.pdf](shots/035-big-text-invoice-pdf.png)  
+![big text: Invoice.pdf](shots/056-big-text-invoice-pdf.png)  
 big text: Invoice.pdf
 
-![big text: Letter.docx](shots/036-big-text-letter-docx.png)  
+![big text: Invoice.pdf > Tools](shots/057-big-text-invoice-pdf-tools.png)  
+big text: Invoice.pdf > Tools
+
+![big text: Invoice.pdf > Select text](shots/058-big-text-invoice-pdf-select-text.png)  
+big text: Invoice.pdf > Select text
+
+![big text: Invoice.pdf > More](shots/059-big-text-invoice-pdf-more.png)  
+big text: Invoice.pdf > More
+
+![big text: Invoice.pdf > Draw](shots/060-big-text-invoice-pdf-draw.png)  
+big text: Invoice.pdf > Draw
+
+![big text: Letter.docx](shots/061-big-text-letter-docx.png)  
 big text: Letter.docx
 
-![big text: Budget.xlsx](shots/037-big-text-budget-xlsx.png)  
+![big text: Letter.docx > Find](shots/062-big-text-letter-docx-find.png)  
+big text: Letter.docx > Find
+
+![big text: Budget.xlsx](shots/063-big-text-budget-xlsx.png)  
 big text: Budget.xlsx
 
-![big text: Talk.pptx](shots/038-big-text-talk-pptx.png)  
+![big text: Budget.xlsx > Find](shots/064-big-text-budget-xlsx-find.png)  
+big text: Budget.xlsx > Find
+
+![big text: Talk.pptx](shots/065-big-text-talk-pptx.png)  
 big text: Talk.pptx
 
-![big text: Notes.odt](shots/039-big-text-notes-odt.png)  
+![big text: Notes.odt](shots/066-big-text-notes-odt.png)  
 big text: Notes.odt
 
-![big text: Short story.epub](shots/040-big-text-short-story-epub.png)  
+![big text: Short story.epub](shots/067-big-text-short-story-epub.png)  
 big text: Short story.epub
 
-![big text: Readme.md](shots/041-big-text-readme-md.png)  
+![big text: Short story.epub > Contents](shots/068-big-text-short-story-epub-contents.png)  
+big text: Short story.epub > Contents
+
+![big text: Short story.epub > Next chapter](shots/069-big-text-short-story-epub-next-chapter.png)  
+big text: Short story.epub > Next chapter
+
+![big text: Readme.md](shots/070-big-text-readme-md.png)  
 big text: Readme.md
 
-![big text: Contacts.csv](shots/042-big-text-contacts-csv.png)  
+![big text: Contacts.csv](shots/071-big-text-contacts-csv.png)  
 big text: Contacts.csv
 
-![big text: Photo.png](shots/043-big-text-photo-png.png)  
+![big text: Photo.png](shots/072-big-text-photo-png.png)  
 big text: Photo.png
 
-![big text: Voice note.wav](shots/044-big-text-voice-note-wav.png)  
+![big text: Voice note.wav](shots/073-big-text-voice-note-wav.png)  
 big text: Voice note.wav
 
-![big text: Clip.mp4](shots/045-big-text-clip-mp4.png)  
+![big text: Clip.mp4](shots/074-big-text-clip-mp4.png)  
 big text: Clip.mp4
 
-![big text: Backup.tar.gz](shots/046-big-text-backup-tar-gz.png)  
+![big text: Backup.tar.gz](shots/075-big-text-backup-tar-gz.png)  
 big text: Backup.tar.gz
 
-![big text: Photos.7z](shots/047-big-text-photos-7z.png)  
+![big text: Photos.7z](shots/076-big-text-photos-7z.png)  
 big text: Photos.7z
 
-![big text: scanner](shots/048-big-text-scanner.png)  
+![big text: scanner](shots/077-big-text-scanner.png)  
 big text: scanner
 
-![big text: Save scan](shots/049-big-text-save-scan.png)  
+![big text: scanner, Auto capture on](shots/078-big-text-scanner-auto-capture-on.png)  
+big text: scanner, Auto capture on
+
+![big text: Save scan](shots/079-big-text-save-scan.png)  
 big text: Save scan
 
-![big text: Save scan, lower down](shots/050-big-text-save-scan-lower-down.png)  
+![big text: Save scan, lower down](shots/080-big-text-save-scan-lower-down.png)  
 big text: Save scan, lower down
 
-![big text: Make Plenty Files your default](shots/051-big-text-make-plenty-files-your-default.png)  
+![big text: Save scan > Crop](shots/081-big-text-save-scan-crop.png)  
+big text: Save scan > Crop
+
+![big text: Save scan > Select text](shots/082-big-text-save-scan-select-text.png)  
+big text: Save scan > Select text
+
+![big text: Make Plenty Files your default](shots/083-big-text-make-plenty-files-your-default.png)  
 big text: Make Plenty Files your default

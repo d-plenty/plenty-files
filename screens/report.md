@@ -171,16 +171,19 @@ Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-- Settings > Safe folder: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Safe folder](shots/041-settings-safe-folder.png)  
+Settings > Safe folder
 
-![Settings > Advanced](shots/041-settings-advanced.png)  
+- Settings > Safe folder: opened a new screen or dialog
+
+![Settings > Advanced](shots/042-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/042-settings-about.png)  
+![Settings > About](shots/043-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -189,183 +192,183 @@ Settings > About
 ## dark
 
 
-![dark: first open 1](shots/043-dark-first-open-1.png)  
+![dark: first open 1](shots/044-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/044-dark-first-open-2.png)  
+![dark: first open 2](shots/045-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/045-dark-first-open-3.png)  
+![dark: first open 3](shots/046-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/046-dark-first-open-4.png)  
+![dark: first open 4](shots/047-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: main screen](shots/047-dark-main-screen.png)  
+![dark: main screen](shots/048-dark-main-screen.png)  
 dark: main screen
 
-![dark: main screen: Downloads, 0 B](shots/048-dark-main-screen-downloads-0-b.png)  
+![dark: main screen: Downloads, 0 B](shots/049-dark-main-screen-downloads-0-b.png)  
 dark: main screen: Downloads, 0 B
 
 - dark: main screen: opened Downloads, 0 B
 
-![dark: main screen: Images, 0 B](shots/049-dark-main-screen-images-0-b.png)  
+![dark: main screen: Images, 0 B](shots/050-dark-main-screen-images-0-b.png)  
 dark: main screen: Images, 0 B
 
 - dark: main screen: opened Images, 0 B
 
-![dark: main screen: Images, 0 B > Sort by (changed)](shots/050-dark-main-screen-images-0-b-sort-by-changed.png)  
+![dark: main screen: Images, 0 B > Sort by (changed)](shots/051-dark-main-screen-images-0-b-sort-by-changed.png)  
 dark: main screen: Images, 0 B > Sort by (changed)
 
-![dark: main screen: Images, 0 B > More options (changed)](shots/051-dark-main-screen-images-0-b-more-options-changed.png)  
+![dark: main screen: Images, 0 B > More options (changed)](shots/052-dark-main-screen-images-0-b-more-options-changed.png)  
 dark: main screen: Images, 0 B > More options (changed)
 
-![dark: tab Favourites](shots/052-dark-tab-favourites.png)  
+![dark: tab Favourites](shots/053-dark-tab-favourites.png)  
 dark: tab Favourites
 
-![dark: tab Safe folder](shots/053-dark-tab-safe-folder.png)  
+![dark: tab Safe folder](shots/054-dark-tab-safe-folder.png)  
 dark: tab Safe folder
 
-![dark: tab Safe folder: Downloads, 0 B](shots/054-dark-tab-safe-folder-downloads-0-b.png)  
+![dark: tab Safe folder: Downloads, 0 B](shots/055-dark-tab-safe-folder-downloads-0-b.png)  
 dark: tab Safe folder: Downloads, 0 B
 
 - dark: tab Safe folder: opened Downloads, 0 B
 
-![dark: tab Bin](shots/055-dark-tab-bin.png)  
+![dark: tab Bin](shots/056-dark-tab-bin.png)  
 dark: tab Bin
 
-![dark: tab Add](shots/056-dark-tab-add.png)  
+![dark: tab Add](shots/057-dark-tab-add.png)  
 dark: tab Add
 
-![dark: tab This phone, 5 GB free](shots/057-dark-tab-this-phone-5-gb-free.png)  
-dark: tab This phone, 5 GB free
+![dark: tab This phone, 5.2 GB free](shots/058-dark-tab-this-phone-5-2-gb-free.png)  
+dark: tab This phone, 5.2 GB free
 
-![dark: tab Clean, tab 1 of 4](shots/058-dark-tab-clean-tab-1-of-4.png)  
+![dark: tab Clean, tab 1 of 4](shots/059-dark-tab-clean-tab-1-of-4.png)  
 dark: tab Clean, tab 1 of 4
 
-![dark: tab Clean, tab 1 of 4: Downloads, 0 B](shots/059-dark-tab-clean-tab-1-of-4-downloads-0-b.png)  
+![dark: tab Clean, tab 1 of 4: Downloads, 0 B](shots/060-dark-tab-clean-tab-1-of-4-downloads-0-b.png)  
 dark: tab Clean, tab 1 of 4: Downloads, 0 B
 
 - dark: tab Clean, tab 1 of 4: opened Downloads, 0 B
 
-![dark: tab Browse, tab 2 of 4](shots/060-dark-tab-browse-tab-2-of-4.png)  
+![dark: tab Browse, tab 2 of 4](shots/061-dark-tab-browse-tab-2-of-4.png)  
 dark: tab Browse, tab 2 of 4
 
-![dark: tab Browse, tab 2 of 4: Downloads, 0 B](shots/061-dark-tab-browse-tab-2-of-4-downloads-0-b.png)  
+![dark: tab Browse, tab 2 of 4: Downloads, 0 B](shots/062-dark-tab-browse-tab-2-of-4-downloads-0-b.png)  
 dark: tab Browse, tab 2 of 4: Downloads, 0 B
 
 - dark: tab Browse, tab 2 of 4: opened Downloads, 0 B
 
-![dark: tab Scan, tab 3 of 4](shots/062-dark-tab-scan-tab-3-of-4.png)  
+![dark: tab Scan, tab 3 of 4](shots/063-dark-tab-scan-tab-3-of-4.png)  
 dark: tab Scan, tab 3 of 4
 
-![dark: tab Share, tab 4 of 4](shots/063-dark-tab-share-tab-4-of-4.png)  
+![dark: tab Share, tab 4 of 4](shots/064-dark-tab-share-tab-4-of-4.png)  
 dark: tab Share, tab 4 of 4
 
-![dark: tab Share, tab 4 of 4: QR code, Scan the code on their Receive screen](shots/064-dark-tab-share-tab-4-of-4-qr-code-scan-the-code-on-their-rec.png)  
+![dark: tab Share, tab 4 of 4: QR code, Scan the code on their Receive screen](shots/065-dark-tab-share-tab-4-of-4-qr-code-scan-the-code-on-their-rec.png)  
 dark: tab Share, tab 4 of 4: QR code, Scan the code on their Receive screen
 
 - dark: tab Share, tab 4 of 4: opened QR code, Scan the code on their Receive screen
 
-![dark: top bar Send](shots/065-dark-top-bar-send.png)  
+![dark: top bar Send](shots/066-dark-top-bar-send.png)  
 dark: top bar Send
 
-![dark: top bar Receive](shots/066-dark-top-bar-receive.png)  
+![dark: top bar Receive](shots/067-dark-top-bar-receive.png)  
 dark: top bar Receive
 
-![dark: settings](shots/067-dark-settings.png)  
+![dark: settings](shots/068-dark-settings.png)  
 dark: settings
 
-![Settings > Accounts and clouds](shots/068-settings-accounts-and-clouds.png)  
+![Settings > Accounts and clouds](shots/069-settings-accounts-and-clouds.png)  
 Settings > Accounts and clouds
 
 - Settings > Accounts and clouds: opened a new screen or dialog
 
-![Settings > Browsing](shots/069-settings-browsing.png)  
+![Settings > Browsing](shots/070-settings-browsing.png)  
 Settings > Browsing
 
 - Settings > Browsing: opened a new screen or dialog
 
-![Settings > Clean-up](shots/070-settings-clean-up.png)  
+![Settings > Clean-up](shots/071-settings-clean-up.png)  
 Settings > Clean-up
 
 - Settings > Clean-up: opened a new screen or dialog
 
-![Settings > Scanner](shots/071-settings-scanner.png)  
+![Settings > Scanner](shots/072-settings-scanner.png)  
 Settings > Scanner
 
 - Settings > Scanner: opened a new screen or dialog
 
-![Settings > Sharing, sdk_gphone64_x86_64](shots/072-settings-sharing-sdk-gphone64-x86-64.png)  
+![Settings > Sharing, sdk_gphone64_x86_64](shots/073-settings-sharing-sdk-gphone64-x86-64.png)  
 Settings > Sharing, sdk_gphone64_x86_64
 
 - Settings > Sharing, sdk_gphone64_x86_64: opened a new screen or dialog
 
-![Settings > Coming soon](shots/073-settings-coming-soon.png)  
+![Settings > Coming soon](shots/074-settings-coming-soon.png)  
 Settings > Coming soon
 
 - Settings > Coming soon: opened a new screen or dialog
 
-![Settings > Make it yours](shots/074-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/075-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/075-settings-accessibility.png)  
+![Settings > Accessibility](shots/076-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/076-settings-language-and-region.png)  
+![Settings > Language and region](shots/077-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/077-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/078-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/078-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/079-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Your data](shots/079-settings-your-data.png)  
+![Settings > Your data](shots/080-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/080-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/081-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/081-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/082-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/082-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/083-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Safe folder](shots/083-settings-safe-folder.png)  
+![Settings > Safe folder](shots/084-settings-safe-folder.png)  
 Settings > Safe folder
 
 - Settings > Safe folder: opened a new screen or dialog
 
-![Settings > Advanced](shots/084-settings-advanced.png)  
+![Settings > Advanced](shots/085-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/085-settings-about.png)  
+![Settings > About](shots/086-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -374,5 +377,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/086-app-drawer.png)  
+![app drawer](shots/087-app-drawer.png)  
 app drawer

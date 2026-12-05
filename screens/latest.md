@@ -1,15 +1,16 @@
 # screens: success
 
-- commit: 638c42d68e9bd636747e3e49d63ec6110aad8e75
-- ref: main
-- run: https://github.com/plentysoftware/plenty-files/actions/runs/47495643789
-- time: 2026-12-05T08:05:28Z
+- commit: 975d2af46f3de0a3a73ec99d8025093cdfdb3875
+- ref: files-0.4.0
+- run: https://github.com/plentysoftware/plenty-files/actions/runs/47529246088
+- time: 2026-12-05T14:34:04Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-files/plenty-files/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:417:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 
 > Task :plenty-apps:commons:compileDebugJavaWithJavac
 > Task :plenty-apps:commons:compressDebugJavaRes
@@ -41,11 +42,12 @@ w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/pl
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/fragments/StorageFragment.kt:157:43 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/fragments/StorageFragment.kt:442:29 'fun bundleOf(vararg pairs: Pair<String, Any?>): Bundle' is deprecated. This method does not provide type safety at compile time. Use the platform `Bundle` class directly instead.
 w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/pdf/PdfFormDialog.kt:51:39 Cast is redundant.
-w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/scan/ScanActivity.kt:240:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/scan/ScanActivity.kt:241:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/share/SendActivity.kt:69:29 'fun <T : Parcelable!> getParcelableArrayListExtra(p0: String!): ArrayList<T!>?' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/share/SendActivity.kt:70:62 'fun <T : Parcelable!> getParcelableExtra(p0: String!): T?' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/share/SendActivity.kt:71:70 'fun <T : Parcelable!> getParcelableArrayListExtra(p0: String!): ArrayList<T!>?' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/scan/ScanActivity.kt:268:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/scan/ScanActivity.kt:269:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/scan/ScanSaveActivity.kt:258:26 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/share/SendActivity.kt:74:29 'fun <T : Parcelable!> getParcelableArrayListExtra(p0: String!): ArrayList<T!>?' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/share/SendActivity.kt:75:62 'fun <T : Parcelable!> getParcelableExtra(p0: String!): T?' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/plentysoftware/files/share/SendActivity.kt:76:70 'fun <T : Parcelable!> getParcelableArrayListExtra(p0: String!): ArrayList<T!>?' is deprecated. Deprecated in Java.
 
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
@@ -55,7 +57,7 @@ w: file:///home/runner/work/plenty-files/plenty-files/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796456979857.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796480115280.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-files/plenty-files/build/reports/problems/problems-report.html
 
@@ -65,7 +67,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 6s
+BUILD SUCCESSFUL in 4m 37s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -76,7 +78,6 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - light: tab Safe folder: opened Downloads, 0 B
 - light: tab Clean, tab 1 of 4: opened Downloads, 0 B
 - light: tab Browse, tab 2 of 4: opened Downloads, 0 B
-- light: tab Share, tab 4 of 4: opened QR code, Scan the code on their Receive screen
 - Settings > Accounts and clouds: opened a new screen or dialog
 - Settings > Browsing: opened a new screen or dialog
 - Settings > Clean-up: opened a new screen or dialog
@@ -93,7 +94,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Recycle bin: opened a new screen or dialog
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
-- Settings > Safe folder: opened a new screen or dialog
+- Settings > Safe folder: opened another app (com.google.android.apps.nexuslauncher)
 - Settings > Advanced: opened a new screen or dialog
 - Settings > Help: opened another app (com.android.chrome)
 - Settings > About: opened a new screen or dialog
@@ -105,7 +106,6 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - dark: tab Safe folder: opened Downloads, 0 B
 - dark: tab Clean, tab 1 of 4: opened Downloads, 0 B
 - dark: tab Browse, tab 2 of 4: opened Downloads, 0 B
-- dark: tab Share, tab 4 of 4: opened QR code, Scan the code on their Receive screen
 - Settings > Accounts and clouds: opened a new screen or dialog
 - Settings > Browsing: opened a new screen or dialog
 - Settings > Clean-up: opened a new screen or dialog

@@ -87,110 +87,102 @@ light: tab Scan, tab 3 of 4
 ![light: tab Share, tab 4 of 4](shots/022-light-tab-share-tab-4-of-4.png)  
 light: tab Share, tab 4 of 4
 
-![light: tab Share, tab 4 of 4: QR code, Scan the code on their Receive screen](shots/023-light-tab-share-tab-4-of-4-qr-code-scan-the-code-on-their-re.png)  
-light: tab Share, tab 4 of 4: QR code, Scan the code on their Receive screen
-
-- light: tab Share, tab 4 of 4: opened QR code, Scan the code on their Receive screen
-
-![light: top bar Send](shots/024-light-top-bar-send.png)  
-light: top bar Send
-
-![light: top bar Receive](shots/025-light-top-bar-receive.png)  
+![light: top bar Receive](shots/023-light-top-bar-receive.png)  
 light: top bar Receive
 
-![light: settings](shots/026-light-settings.png)  
+![light: settings](shots/024-light-settings.png)  
 light: settings
 
-![Settings > Accounts and clouds](shots/027-settings-accounts-and-clouds.png)  
+![Settings > Accounts and clouds](shots/025-settings-accounts-and-clouds.png)  
 Settings > Accounts and clouds
 
 - Settings > Accounts and clouds: opened a new screen or dialog
 
-![Settings > Browsing](shots/028-settings-browsing.png)  
+![Settings > Browsing](shots/026-settings-browsing.png)  
 Settings > Browsing
 
 - Settings > Browsing: opened a new screen or dialog
 
-![Settings > Clean-up](shots/029-settings-clean-up.png)  
+![Settings > Clean-up](shots/027-settings-clean-up.png)  
 Settings > Clean-up
 
 - Settings > Clean-up: opened a new screen or dialog
 
-![Settings > Scanner](shots/030-settings-scanner.png)  
+![Settings > Scanner](shots/028-settings-scanner.png)  
 Settings > Scanner
 
 - Settings > Scanner: opened a new screen or dialog
 
-![Settings > Sharing, sdk_gphone64_x86_64](shots/031-settings-sharing-sdk-gphone64-x86-64.png)  
+![Settings > Sharing, sdk_gphone64_x86_64](shots/029-settings-sharing-sdk-gphone64-x86-64.png)  
 Settings > Sharing, sdk_gphone64_x86_64
 
 - Settings > Sharing, sdk_gphone64_x86_64: opened a new screen or dialog
 
-![Settings > Coming soon](shots/032-settings-coming-soon.png)  
+![Settings > Coming soon](shots/030-settings-coming-soon.png)  
 Settings > Coming soon
 
 - Settings > Coming soon: opened a new screen or dialog
 
-![Settings > Make it yours](shots/033-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/031-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/034-settings-accessibility.png)  
+![Settings > Accessibility](shots/032-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/035-settings-language-and-region.png)  
+![Settings > Language and region](shots/033-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/036-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/034-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/037-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/035-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Your data](shots/038-settings-your-data.png)  
+![Settings > Your data](shots/036-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/039-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/037-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/040-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/038-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/041-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/039-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Safe folder](shots/042-settings-safe-folder.png)  
+![Settings > Safe folder](shots/040-settings-safe-folder.png)  
 Settings > Safe folder
 
 - Settings > Safe folder: opened a new screen or dialog
 
-![Settings > Advanced](shots/043-settings-advanced.png)  
+![Settings > Advanced](shots/041-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/044-settings-about.png)  
+![Settings > About](shots/042-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -199,32 +191,32 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_yBQ8b-Wl.", "removed", null], ["Work phone", "dev_NKpUW14j.", "on", null], ["Google sdk_gphone64_x86_64", "dev_LjFex0aC.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_CoXCWiJp.", "removed", null], ["Work phone", "dev_w3xiTd7p.", "on", null], ["Google sdk_gphone64_x86_64", "dev_j9cefUqW.", "on", null]], "records": {"settings": {"(other)": 1}}}
 
-![reinstalled: first open 1](shots/045-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/043-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/046-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/044-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/047-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/045-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/048-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/046-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_yBQ8b-Wl.", "removed", null], ["Work phone", "dev_NKpUW14j.", "on", null], ["Google sdk_gphone64_x86_64", "dev_LjFex0aC.", "removed", "dev_Bpsbk33Zvngn"], ["Google sdk_gphone64_x86_64", "dev_Bpsbk33Z.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_CoXCWiJp.", "removed", null], ["Work phone", "dev_w3xiTd7p.", "on", null], ["Google sdk_gphone64_x86_64", "dev_j9cefUqW.", "removed", "dev_WSlkLRo0H2o1"], ["Google sdk_gphone64_x86_64", "dev_WSlkLRo0.", "on", null]], "records": {"settings": {"(other)": 1}}}
 
-![reinstalled: main screen](shots/049-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/047-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/050-plenty-connect-page.png)  
+![Plenty Connect page](shots/048-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/051-left-plenty-connect.png)  
+![left Plenty Connect](shots/049-left-plenty-connect.png)  
 left Plenty Connect
 
-- left and joined again: {"devices": [["Old Pixel", "dev_yBQ8b-Wl.", "removed", null], ["Work phone", "dev_NKpUW14j.", "on", null], ["Google sdk_gphone64_x86_64", "dev_LjFex0aC.", "removed", "dev_Bpsbk33Zvngn"], ["Google sdk_gphone64_x86_64", "dev_Bpsbk33Z.", "on", null]], "records": {"settings": {"(other)": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_CoXCWiJp.", "removed", null], ["Work phone", "dev_w3xiTd7p.", "on", null], ["Google sdk_gphone64_x86_64", "dev_j9cefUqW.", "removed", "dev_WSlkLRo0H2o1"], ["Google sdk_gphone64_x86_64", "dev_WSlkLRo0.", "on", null]], "records": {"settings": {"(other)": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -235,11 +227,11 @@ left Plenty Connect
 - Declan's old phone (removed from the server): one of each thing for every app, "From your old phone (…)". They must come back.
 - Declan's work phone (still on the server): one of each, "From your other phone (…)". They stay that phone's.
 - Recordings (with their audio): one from the old phone, one from the work phone, and "Sam's voice memo" shared with Declan, view only.
-- Recipes: a meal on the plan with each recipe. Files: Declan's settings with two clouds, from the old phone.
+- Recipes: a meal on the plan with each recipe. Warranty: a warranty. Plants: a home with a plant in it. Files: Declan's settings with two clouds, from the old phone.
 - Talk: a contact, a call and a text from each phone (and the same for Contacts, Phone and Messages on their own).
 
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.16.0 on port 8787, data in /tmp/household-poS4jx
+Plenty Connect 0.16.0 on port 8787, data in /tmp/household-DXBwg9
 ```
